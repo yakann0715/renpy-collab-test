@@ -17,7 +17,7 @@ define ke = Character("ケイ", color="#c0c0c0")
 define pi = Character("ピーター", color="#ffb36b")
 define do = Character("ドーラ", color="#b0ffd9")
 define ei = Character("電影ライダー", color="#ff6b6b")
-define voice = Character("？？？", color="#888888")
+define bc = Character("？？？", color="#888888")
 
 # 背景 (ダミー: 色ベタ。本番背景が来たら同名で差し替える)
 image bg black = Solid("#000000")
