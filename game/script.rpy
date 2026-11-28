@@ -46,7 +46,6 @@ image kei dummy = Transform(Solid("#90a4ae"), xysize=(240, 420))
 image peter dummy = Transform(Solid("#ffb74d"), xysize=(240, 420))
 image dora dummy = Transform(Solid("#80cbc4"), xysize=(240, 420))
 image eiden dummy = Transform(Solid("#e57373"), xysize=(240, 420))
-image kanri dummy = Transform(Solid("#212121"), xysize=(240, 420))
 
 transform small_shake:
     xoffset 0
